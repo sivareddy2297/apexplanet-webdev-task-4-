@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Portfolio Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <nav>
+      <h1 class="logo">🚀 MyPortfolio</h1>
+      <ul>
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="hero">
+    <img src="https://picsum.photos/200" alt="Profile Picture" class="profile-pic">
+    <div>
+      <h2>Hello, I'm <span class="highlight">siva</span></h2>
+      <p>I’m a web developer who loves creating <b>responsive</b>, <b>interactive</b>,  
+         and <b>user-friendly</b> websites using HTML, CSS, and JavaScript.</p>
+      <a href="#projects" class="btn">✨ Explore My Work</a>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects">
+    <h2 class="page-title">💻 My Projects</h2>
+    <div class="project-grid">
+      <!-- To-Do App -->
+      <div class="card">
+        <h3>📝 To-Do List App</h3>
+        <input type="text" id="taskInput" placeholder="Add a new task...">
+        <ul id="taskList"></ul>
+      </div>
+
+      <!-- Product Listing Page -->
+      <div class="card">
+        <h3>🛍️ Product Listing</h3>
+        <label>Filter:
+          <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="tech">Tech</option>
+            <option value="fashion">Fashion</option>
+          </select>
+        </label>
+        <label>Sort:
+          <select id="sortFilter">
+            <option value="">Default</option>
+            <option value="price">Price</option>
+            <option value="rating">Rating</option>
+          </select>
+        </label>
+        <div id="productList" class="product-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2 class="page-title">📩 Contact Me</h2>
+    <form id="contactForm" class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 MyPortfolio </p>
+  </footer>
+
+  <!-- ===== Image Modal ===== -->
+  <div id="imageModal" class="modal">
+    <span id="closeModal" class="close">&times;</span>
+    <img id="modalImg" class="modal-content">
+    <div id="caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
